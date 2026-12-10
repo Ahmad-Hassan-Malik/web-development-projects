@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A simple responsive landing page.">
+    <title>The Landing Page</title>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="logo">MyBrand</div>
+        
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#features">Features</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Build Something Amazing</h1>
+            <p>This is a responsive landing page built with HTML and CSS.</p>
+            
+            <form class="signup-form">
+                <label for="email" class="sr-only">Email Address</label>
+                <input type="email" id="email" placeholder="Enter your email" required>
+                <button type="submit">Get Started</button>
+            </form>
+        </section>
+
+        <section id="features" class="features-grid">
+            <h2>Our Features</h2>
+            
+            <div class="grid-container">
+                
+                <article class="card">
+                    <img src="images/fast.jpeg" alt="Feature 1 placeholder">
+                    <h3>Fast</h3>
+                    <p>Lightning fast performance for all your needs.</p>
+                </article>
+
+                <article class="card">
+                    <img src="images/secure.jpeg" alt="Feature 2 placeholder">
+                    <h3>Secure</h3>
+                    <p>Top-notch security to keep your data safe.</p>
+                </article>
+
+                <article class="card">
+                    <img src="images/responsive.jpeg" alt="Feature 3 placeholder">
+                    <h3>Responsive</h3>
+                    <p>Looks great on phones, tablets, and desktops.</p>
+                </article>
+
+            </div>
+        </section>
+
+    </main>
+    
+    <footer id="contact">
+        <p>&copy; 2026 MyBrand. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
